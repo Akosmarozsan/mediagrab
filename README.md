@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **A MediaGrab új neve BlokiMusic, és új repóba költözött: [github.com/Akosmarozsan/BlokiMusic](https://github.com/Akosmarozsan/BlokiMusic).** Ez a repó már nem frissül, csak a régi kiadások miatt maradt meg.
+>
+> **[BlokiMusic letöltése Windowsra](https://github.com/Akosmarozsan/BlokiMusic/releases/latest/download/BlokiMusic-Setup.exe)** · [Letöltőoldal](https://akosmarozsan.github.io/BlokiMusic/). A BlokiMusic telepítője a meglévő MediaGrab-telepítést frissíti, a beállítások és az előzmények megmaradnak.
+>
+> *MediaGrab is now **BlokiMusic** and lives at [Akosmarozsan/BlokiMusic](https://github.com/Akosmarozsan/BlokiMusic). This repository is no longer updated.*
+
 <div align="center">
 
 # ⭳ MediaGrab
@@ -11,7 +18,7 @@
 ![Tesztek](https://img.shields.io/badge/tesztek-117%20sikeres-3DD68C)
 ![Licenc](https://img.shields.io/badge/licenc-MIT-0E1A2B)
 
-**[Letöltés Windowsra](https://github.com/Akosmarozsan/mediagrab/releases/latest/download/MediaGrab-Setup.exe)** · [Letöltőoldal](https://akosmarozsan.github.io/mediagrab/)
+Régi kiadás (v1.2.1): [MediaGrab-Setup.exe](https://github.com/Akosmarozsan/mediagrab/releases/download/v1.2.1/MediaGrab-Setup.exe). Az új verzió: [BlokiMusic](https://github.com/Akosmarozsan/BlokiMusic/releases/latest).
 
 <img src="docs/screenshots/letoltes-video.png" alt="MediaGrab – letöltés videó módban" width="860">
 
